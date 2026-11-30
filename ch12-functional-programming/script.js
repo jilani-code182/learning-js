@@ -4,7 +4,7 @@
 // - Mutability
 // - Immutability
 // - Currying
-// - (Memoization)
+// - Memoization (Covered in React)
 
 
 // Pure Function: -------------------------------------------------------
