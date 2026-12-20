@@ -5,6 +5,8 @@
 // - Content Manipulation
 // - Attribute Manipulation 
 // - Style Manipulation 
+// - Dynamic DOM Manipulation
+
 
 
 // What is DOM ?: ----------------------------------------------------------------
@@ -72,13 +74,38 @@ console.log(link.getAttribute("href"))
 link.removeAttribute("href")
 
 
+// Style Manipulation: ----------------------------------------------------------------
+
+// 1. Dot notation 
+// 2. classList.add()
+// 3. classList.remove()
+// 4. classList.toggle()
+
+
+// 1. Adding styles through dot notation
+button = document.querySelector("button")
+button.style.color = "red"
+button.style.fontFamily="Arial"
+button.style.backgroundColor="Green"
+
+// 2. Adding class
+h5 = document.querySelector("h5")
+h5.classList.add("design")
+
+// 3. Removing class
+paragraph[0].classList.remove("para")
+
+// 4. Toggling class
+heading.classList.toggle("design")
+
+
 
 // Dynamic DOM Manipulation: ---------------------------------------------------------
 
 // 1. createElement()
-// 2. append()
+// 2. appendChild() or append()
 // 3. prepend()
-// 4. remove()
+// 4. removeChild()
 
 
 // 1. createElement()
@@ -99,22 +126,4 @@ a = document.querySelector("a")
 a.remove()
 
 
-
-// Style Manipulation: ----------------------------------------------------------------
-
-// 1. Adding styles
-button = document.querySelector("button")
-button.style.color = "red"
-button.style.fontFamily="Arial"
-button.style.backgroundColor="Green"
-
-// 2. Adding class
-h5 = document.querySelector("h5")
-h5.classList.add("design")
-
-// 3. Removing class
-paragraph[0].classList.remove("para")
-
-// 4. Toggling class
-heading.classList.toggle("design")
 
